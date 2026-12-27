@@ -8,13 +8,13 @@ I work with React, Next.js, TypeScript and Angular, and I am currently focused o
 
 ### HST Quest — gamified Hypertrophy-Specific Training
 
-A full-stack training app that turns the HST method (15 / 10 / 5-rep blocks, strategic deconditioning, progressive overload) into a game: missions, XP, levels, medals and an evolving warrior hero.
+A full-stack training app that turns the HST method (15 / 10 / 5-rep blocks, strategic deconditioning, progressive overload) into a game: missions, XP, levels, medals, an evolving warrior hero and a full-body progress-photo archive — one photo per completed session, in a carousel with the first photo pinned for comparison (new in v1.1.0).
 
 - **Live demo:** https://hst-quest.vercel.app
-- **Code:** https://github.com/stefanodo/hstquest — v1.0.0, 157 tests, ~90% line coverage
+- **Code:** https://github.com/stefanodo/hstquest — v1.1.0, 202 tests, 92.7% line coverage
 - **API docs (Swagger / OpenAPI):** https://hst-quest.vercel.app/api/docs
 
-Built with React 19, Vite and TypeScript, MobX stores, React Router with lazy loading and Radix UI on the frontend; an Express backend with Zod DTOs as the single source of truth for the OpenAPI spec and the generated frontend types; Google sign-in, secured hero-photo upload, Docker for local development and continuous deployment to Vercel. Every change ships with its tests in the same commit.
+Built with React 19, Vite and TypeScript, MobX stores, React Router with lazy loading and Radix UI on the frontend; an Express backend with Zod DTOs as the single source of truth for the OpenAPI spec and the generated frontend types; Google sign-in, secured hero and progress-photo uploads, Docker for local development and continuous deployment to Vercel. Every change ships with its tests in the same commit.
 
 ## More work
 
