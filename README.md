@@ -4,14 +4,16 @@
 
 I work with React, Next.js, TypeScript and Angular, and I am currently focused on generative AI, AI agents and the Model Context Protocol (MCP) — building products where solid frontend engineering meets applied AI.
 
+> Not an engineer by title; by trade, I have been one for ten years.
+
 ## Featured project
 
 ### HST Quest — gamified Hypertrophy-Specific Training
 
-A full-stack training product in production on its own domain that turns the HST method (15 / 10 / 5-rep blocks, strategic deconditioning, progressive overload) into a game — "HST without the notebook": calculated loads, missions, XP, levels, twelve rotatable 3D medals with engraved backs, real-time activity rings and a full-body progress-photo archive, one photo per completed session, in a carousel with the first photo pinned for comparison. Spanish and English throughout, with a public landing, SEO and social cards, account deletion with a formal email receipt, and a native SwiftUI iOS app with Liquid Glass and Apple Health sharing the same backend and account.
+A full-stack training product in production on its own domain that turns the HST method (15 / 10 / 5-rep blocks, strategic deconditioning, progressive overload) into a game — "HST without the notebook". **Boost Performance** is the default: add the weight you currently lift for 15 reps and the app calculates your whole cycle towards a +10% or +20% goal, with a realistic progression and no forcing; **Pro** mode keeps every load fully customisable for experienced lifters. A real training calendar (Monday / Wednesday / Friday sessions, cardio, stretching, light exercise or rest in between) locks the next session until its planned day and recalculates from your last completed session if life gets in the way. Routines can be shared by link or QR, exercises reordered mid-session by drag and drop, and a sequential rest timer keeps sets honest. Missions, XP, levels, twelve rotatable 3D medals with engraved backs, real-time activity rings and a full-body progress-photo archive complete the game. Spanish and English throughout, with a public landing, SEO and social cards, account deletion with a formal email receipt, and a native SwiftUI iOS app with Liquid Glass and Apple Health sharing the same backend and account.
 
 - **Live:** https://hstquest.com (English at https://hstquest.com/en)
-- **Code:** https://github.com/stefanodo/hstquest — v1.8.2, 338 tests, 93.05% line / 94.24% function coverage, CI on every pull request
+- **Code:** https://github.com/stefanodo/hstquest — v1.9.3, 400 tests, CI on every pull request, protected main
 - **API docs (Swagger / OpenAPI):** https://hstquest.com/api/docs
 
 Built with React 19, Vite and TypeScript, MobX stores, React Router with lazy loading, Radix UI and i18next on the frontend; an Express backend with Zod DTOs as the single source of truth for the OpenAPI spec and the generated frontend types; Google sign-in, secured hero and progress-photo uploads, security headers and rate limiting, daily backups, Docker for local development and continuous deployment to Vercel. The native iOS app is SwiftUI with system Liquid Glass, HealthKit and String Catalogs localisation, version-synced with the web. Every change ships with its tests in the same commit, and the README is maintained in English and Spanish.
